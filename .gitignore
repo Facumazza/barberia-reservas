@@ -1,0 +1,29 @@
+# Archivos de compilación
+/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Archivos de IDEs
+/.idea/
+/.vscode/
+/*.iml
+/.project
+/.classpath/
+/.settings/
+/bin/
+/out/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de logs
+*.log
+
+# Variables de entorno o configuración local
+application.properties
+application.yml
+.env
+
