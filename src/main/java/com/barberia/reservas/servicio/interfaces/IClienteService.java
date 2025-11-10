@@ -1,6 +1,6 @@
-package com.barberia.reservas.gm.servicio.interfaces;
+package com.barberia.reservas.servicio.interfaces;
 
-import com.barberia.reservas.gm.modelo.Cliente;
+import com.barberia.reservas.modelo.Cliente;
 import java.util.List;
 import java.util.Optional;
 

@@ -1,9 +1,9 @@
-package com.barberia.reservas.gm.servicio.imp;
+package com.barberia.reservas.servicio.imp;
 
-import com.barberia.reservas.gm.modelo.Barbero;
-import com.barberia.reservas.gm.repositorio.BarberoRepository;
-import com.barberia.reservas.gm.servicio.imp.BarberoService;
-import com.barberia.reservas.gm.servicio.interfaces.IBarberoService;
+import com.barberia.reservas.modelo.Barbero;
+import com.barberia.reservas.repositorio.BarberoRepository;
+import com.barberia.reservas.servicio.imp.BarberoService;
+import com.barberia.reservas.servicio.interfaces.IBarberoService;
 
 import org.springframework.stereotype.Service;
 import java.util.List;

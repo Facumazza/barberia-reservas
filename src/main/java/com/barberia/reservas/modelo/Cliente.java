@@ -1,4 +1,4 @@
-package com.barberia.reservas.gm.modelo;
+package com.barberia.reservas.modelo;
 
 import jakarta.persistence.Id;
 

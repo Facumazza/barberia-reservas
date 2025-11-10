@@ -1,8 +1,8 @@
-package com.barberia.reservas.gm.servicio.interfaces;
+package com.barberia.reservas.servicio.interfaces;
 
 import java.util.*;
 
-import com.barberia.reservas.gm.modelo.Servicio;
+import com.barberia.reservas.modelo.Servicio;
 
 public interface IServicioService {
 	   List<Servicio> listarTodos();

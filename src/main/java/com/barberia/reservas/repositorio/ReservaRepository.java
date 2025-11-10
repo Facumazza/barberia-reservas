@@ -1,6 +1,6 @@
-package com.barberia.reservas.gm.repositorio;
+package com.barberia.reservas.repositorio;
 
-import com.barberia.reservas.gm.modelo.Reserva;
+import com.barberia.reservas.modelo.Reserva;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.time.LocalDate;
